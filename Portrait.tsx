@@ -1,11 +1,11 @@
 import detective from "./detective.jpg";
 import gordeev from "./gordeev.jpg";
 import max from "./max.jpg";
-import professor from "./professor.jpg";
+import professor from "./vera.jpg";
 import vera from "./vera.jpg";
 import viktor from "./viktor.jpg";
 import type { Speaker } from "./types";
-import { cn } from "../utils/cn";
+import { cn } from "./cn";
 
 export const CAST: Record<Speaker, { name: string; role: string; color: string; img?: string }> = {
   you: { name: "Вы", role: "детектив Ковалёв", color: "text-amber-300", img: detective },
