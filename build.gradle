@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.razym.detective_game_1'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.razym.detective_game_1'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
