@@ -1,14 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Deduction } from "./components/Deduction";
-import { Dialog } from "./components/Dialog";
-import { Hud, type ClueCard, type ToastItem } from "./components/Hud";
-import { Briefing, HowTo, MainMenu } from "./components/Menu";
-import { Confront, EndingScreen, GameOver, Journal, Pause, Report, type JournalEntry } from "./components/Screens";
-import { TouchControls } from "./components/TouchControls";
-import { audio } from "./game/audio";
-import { Engine } from "./game/engine";
-import { LEVELS, makeEndlessLevel, PROLOGUE, TWIST, type Ending } from "./game/levels";
-import type { EngineEvents, HudState, LevelConfig, LevelResult, Line } from "./game/types";
+import { Deduction } from "./Deduction";
+import { Dialog } from "./Dialog";
+import { Hud, type ClueCard, type ToastItem } from "./Hud";
+import { Briefing, HowTo, MainMenu } from "./Menu";
+import { Confront, EndingScreen, GameOver, Journal, Pause, Report, type JournalEntry } from "./Screens";
+import { TouchControls } from "./TouchControls";
+import { audio } from "./audio";
+import { Engine } from "./engine";
+import { LEVELS, makeEndlessLevel, PROLOGUE, TWIST, type Ending } from "./levels";
+import type { EngineEvents, HudState, LevelConfig, LevelResult, Line } from "./types";
 
 const MENU_LEVEL: LevelConfig = { ...LEVELS[1], clues: [], coffee: 0, agents: 5, drones: 2, cars: 8 };
 
