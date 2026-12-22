@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type PointerEvent as RPointerEvent } from "react";
-import { input, resetInput } from "../game/input";
-import type { HudState } from "../game/types";
-import { cn } from "../utils/cn";
+import { input, resetInput } from "../input";
+import type { HudState } from "../types";
+import { cn } from "../cn";
 
 const R = 56;
 
