@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { audio } from "../game/audio";
-import { CONFRONT, ENDINGS, type Ending } from "../game/levels";
-import type { Clue, LevelConfig, LevelResult } from "../game/types";
-import { cn } from "../utils/cn";
+import { audio } from "../audio";
+import { CONFRONT, ENDINGS, type Ending } from "../levels";
+import type { Clue, LevelConfig, LevelResult } from "../types";
+import { cn } from "../cn";
 import { Dialog } from "./Dialog";
 import { useEnter } from "./Menu";
 import { Portrait } from "./Portrait";
