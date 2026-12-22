@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
-import { audio } from "../audio";
-import type { Line } from "../types";
-import { cn } from "../cn";
+import { audio } from "./audio";
+import type { Line } from "./types";
+import { cn } from "./cn";
 import { CAST, Portrait } from "./Portrait";
 
 interface Props {
