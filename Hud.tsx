@@ -1,6 +1,6 @@
 import type { MouseEvent } from "react";
-import type { Clue, HudState, Line, Tone } from "../game/types";
-import { cn } from "../utils/cn";
+import type { Clue, HudState, Line, Tone } from "../types";
+import { cn } from "../cn";
 import { formatTime } from "./Menu";
 import { CAST, Portrait } from "./Portrait";
 
