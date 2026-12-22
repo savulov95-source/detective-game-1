@@ -1,10 +1,10 @@
-import detective from "../assets/detective.jpg";
-import gordeev from "../assets/gordeev.jpg";
-import max from "../assets/max.jpg";
-import professor from "../assets/professor.jpg";
-import vera from "../assets/vera.jpg";
-import viktor from "../assets/viktor.jpg";
-import type { Speaker } from "../game/types";
+import detective from "./detective.jpg";
+import gordeev from "./gordeev.jpg";
+import max from "./max.jpg";
+import professor from "./professor.jpg";
+import vera from "./vera.jpg";
+import viktor from "./viktor.jpg";
+import type { Speaker } from "./types";
 import { cn } from "../utils/cn";
 
 export const CAST: Record<Speaker, { name: string; role: string; color: string; img?: string }> = {
