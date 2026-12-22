@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
-import { audio } from "../audio";
-import type { Clue, Deduction as DeductionT } from "../types";
-import { cn } from "../cn";
+import { audio } from "./audio";
+import type { Clue, Deduction as DeductionT } from "./types";
+import { cn } from "./cn";
 import { useEnter } from "./Menu";
 import { Portrait } from "./Portrait";
 
