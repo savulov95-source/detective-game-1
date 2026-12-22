@@ -1,5 +1,5 @@
 import { useEffect, type ReactNode } from "react";
-import type { LevelConfig } from "../game/types";
+import type { LevelConfig } from "./types";
 import { Portrait } from "./Portrait";
 
 export function formatTime(t: number) {
